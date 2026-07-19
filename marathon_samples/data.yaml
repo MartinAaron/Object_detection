@@ -1,0 +1,13 @@
+path: D:/Code/Python/ObjectDetection/marathon_samples
+train: images/train
+val: images/val
+
+kpt_shape:
+  - 6
+  - 3
+
+names:
+  0: enemy
+  1: friend
+
+flip_idx: [0, 1, 3, 2, 5, 4]
